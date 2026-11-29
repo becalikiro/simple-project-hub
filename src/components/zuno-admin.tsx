@@ -3,9 +3,9 @@ import { useMemo, useState } from "react";
 import {
   Activity, AlertCircle, ArrowUpRight, Bell, Bot, Building2, CalendarDays,
   CheckCircle2, ChevronDown, ChevronRight, CreditCard, Download, Ellipsis,
-  FileText, Filter, Headphones, LayoutDashboard, LockKeyhole, Menu, MessageCircle,
+  FileText, Filter, LayoutDashboard, LockKeyhole, Menu, MessageCircle,
   MoreHorizontal, Network, Plus, Search, Settings, ShieldCheck, Smartphone,
-  Sparkles, Users, Wallet, Webhook, X, Zap, Globe2, CircleHelp
+  Sparkles, Users, Wallet, Webhook, X, Zap, CircleHelp
 } from "lucide-react";
 import {
   Area, AreaChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer,
