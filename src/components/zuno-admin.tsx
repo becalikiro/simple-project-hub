@@ -1,3 +1,4 @@
+import "./zuno-admin.css";
 import { useMemo, useState } from "react";
 import {
   Activity, AlertCircle, ArrowUpRight, Bell, Bot, Building2, CalendarDays,
